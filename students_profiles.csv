@@ -1,0 +1,11 @@
+id,name,annual_average,number_of_repeats,algorithms,programming,mathematics,probability_statistics,networks,systems_security,software_engineering,databases,english,interest_ai,interest_se,interest_cyber,teamwork,disciplinary_record
+S01,Rym,15.2,0,16,15,16,15,11,10,13,14,14,9,6,3,yes,no
+S02,Sara,13.8,1,12,17,11,8,12,11,16,15,13,7,9,4,yes,no
+S03,Yacine,14.5,0,13,14,12,12,17,16,12,12,12,3,5,9,yes,yes
+S04,Mina,11.2,1,10,11,12,11,10,9,11,10,12,8,6,5,yes,no
+S05,Karim,12.5,1,11,16,9,9,13,14,14,13,11,4,8,8,no,no
+S06,Meriem,16.8,0,17,17,16,16,15,15,16,16,16,8,8,8,yes,no
+S07,Oussama,13,2,14,13,14,13,12,11,12,13,12,7,6,5,yes,no
+S08,Nada,12,0,12,12,13,13,10,9,12,12,13,,7,3,yes,no
+S09,Walid,14,0,9,14,15,14,9,8,15,13,12,3,,4,yes,no
+S10,Fares,12.3,0,13,13,12,12,,12,12,12,12,6,6,6,yes,no
