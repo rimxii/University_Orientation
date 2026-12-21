@@ -1,0 +1,11 @@
+rank,id,name,annual_average,preferences_used,assigned_specialty,decision
+1,S06,Meriem,16.8,IA > SE > CYBER,IA,Assigned by preference order; All classical conditions satisfied
+2,S01,Rym,15.2,IA > SE > CYBER,IA,Assigned by preference order; All classical conditions satisfied
+3,S03,Yacine,14.5,CYBER > SE > IA,CYBER,Assigned by preference order; All classical conditions satisfied
+4,S09,Walid,14.0,IA > CYBER > SE,IA,Assigned by preference order; All classical conditions satisfied
+5,S02,Sara,13.8,SE > IA > CYBER,SE,Assigned by preference order; All classical conditions satisfied
+6,S07,Oussama,13.0,SE > IA > CYBER,SE,Assigned by preference order; All classical conditions satisfied
+7,S05,Karim,12.5,CYBER > SE > IA,CYBER,Assigned by preference order; All classical conditions satisfied
+8,S10,Fares,12.3,CYBER > SE > IA,SE,Assigned by preference order; All classical conditions satisfied
+9,S08,Nada,12.0,SE > CYBER > IA,SE,Assigned by preference order; All classical conditions satisfied
+10,S04,Mina,11.2,SE > IA > CYBER,Not assigned,No accessible specialty with available seats

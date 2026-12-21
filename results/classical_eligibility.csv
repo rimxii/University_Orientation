@@ -1,0 +1,31 @@
+id,name,specialty,status,reason
+S01,Rym,IA,ELIGIBLE,All classical conditions satisfied
+S01,Rym,SE,ELIGIBLE,All classical conditions satisfied
+S01,Rym,CYBER,INELIGIBLE,Interest below minimum
+S02,Sara,IA,INELIGIBLE,Interest below minimum
+S02,Sara,SE,ELIGIBLE,All classical conditions satisfied
+S02,Sara,CYBER,INELIGIBLE,Interest below minimum
+S03,Yacine,IA,INELIGIBLE,Interest below minimum
+S03,Yacine,SE,ELIGIBLE,All classical conditions satisfied
+S03,Yacine,CYBER,ELIGIBLE,All classical conditions satisfied
+S04,Mina,IA,INELIGIBLE,"Essential grade below minimum: mathematics, probability_statistics"
+S04,Mina,SE,ELIGIBLE,All classical conditions satisfied
+S04,Mina,CYBER,INELIGIBLE,Interest below minimum
+S05,Karim,IA,INELIGIBLE,Interest below minimum
+S05,Karim,SE,ELIGIBLE,All classical conditions satisfied
+S05,Karim,CYBER,ELIGIBLE,All classical conditions satisfied
+S06,Meriem,IA,ELIGIBLE,All classical conditions satisfied
+S06,Meriem,SE,ELIGIBLE,All classical conditions satisfied
+S06,Meriem,CYBER,ELIGIBLE,All classical conditions satisfied
+S07,Oussama,IA,ELIGIBLE,All classical conditions satisfied
+S07,Oussama,SE,ELIGIBLE,All classical conditions satisfied
+S07,Oussama,CYBER,ELIGIBLE,All classical conditions satisfied
+S08,Nada,IA,UNKNOWN,Missing average or interest information
+S08,Nada,SE,ELIGIBLE,All classical conditions satisfied
+S08,Nada,CYBER,INELIGIBLE,Interest below minimum
+S09,Walid,IA,ELIGIBLE,All classical conditions satisfied
+S09,Walid,SE,UNKNOWN,Missing average or interest information
+S09,Walid,CYBER,ELIGIBLE,All classical conditions satisfied
+S10,Fares,IA,INELIGIBLE,Interest below minimum
+S10,Fares,SE,ELIGIBLE,All classical conditions satisfied
+S10,Fares,CYBER,UNKNOWN,Missing grades: networks

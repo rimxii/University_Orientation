@@ -1,0 +1,56 @@
+\n=== CLASSICAL ELIGIBILITY ===
+ id    name specialty     status                                                             reason
+S01     Rym        IA   ELIGIBLE                                 All classical conditions satisfied
+S01     Rym        SE   ELIGIBLE                                 All classical conditions satisfied
+S01     Rym     CYBER INELIGIBLE                                             Interest below minimum
+S02    Sara        IA INELIGIBLE                                             Interest below minimum
+S02    Sara        SE   ELIGIBLE                                 All classical conditions satisfied
+S02    Sara     CYBER INELIGIBLE                                             Interest below minimum
+S03  Yacine        IA INELIGIBLE                                             Interest below minimum
+S03  Yacine        SE   ELIGIBLE                                 All classical conditions satisfied
+S03  Yacine     CYBER   ELIGIBLE                                 All classical conditions satisfied
+S04    Mina        IA INELIGIBLE Essential grade below minimum: mathematics, probability_statistics
+S04    Mina        SE   ELIGIBLE                                 All classical conditions satisfied
+S04    Mina     CYBER INELIGIBLE                                             Interest below minimum
+S05   Karim        IA INELIGIBLE                                             Interest below minimum
+S05   Karim        SE   ELIGIBLE                                 All classical conditions satisfied
+S05   Karim     CYBER   ELIGIBLE                                 All classical conditions satisfied
+S06  Meriem        IA   ELIGIBLE                                 All classical conditions satisfied
+S06  Meriem        SE   ELIGIBLE                                 All classical conditions satisfied
+S06  Meriem     CYBER   ELIGIBLE                                 All classical conditions satisfied
+S07 Oussama        IA   ELIGIBLE                                 All classical conditions satisfied
+S07 Oussama        SE   ELIGIBLE                                 All classical conditions satisfied
+S07 Oussama     CYBER   ELIGIBLE                                 All classical conditions satisfied
+S08    Nada        IA    UNKNOWN                            Missing average or interest information
+S08    Nada        SE   ELIGIBLE                                 All classical conditions satisfied
+S08    Nada     CYBER INELIGIBLE                                             Interest below minimum
+S09   Walid        IA   ELIGIBLE                                 All classical conditions satisfied
+S09   Walid        SE    UNKNOWN                            Missing average or interest information
+S09   Walid     CYBER   ELIGIBLE                                 All classical conditions satisfied
+S10   Fares        IA INELIGIBLE                                             Interest below minimum
+S10   Fares        SE   ELIGIBLE                                 All classical conditions satisfied
+S10   Fares     CYBER    UNKNOWN                                           Missing grades: networks
+\n=== RANKING AND ALLOCATION ===
+ rank  id    name  annual_average preferences_used assigned_specialty                                                         decision
+    1 S06  Meriem            16.8  IA > SE > CYBER                 IA Assigned by preference order; All classical conditions satisfied
+    2 S01     Rym            15.2  IA > SE > CYBER                 IA Assigned by preference order; All classical conditions satisfied
+    3 S03  Yacine            14.5  CYBER > SE > IA              CYBER Assigned by preference order; All classical conditions satisfied
+    4 S09   Walid            14.0  IA > CYBER > SE                 IA Assigned by preference order; All classical conditions satisfied
+    5 S02    Sara            13.8  SE > IA > CYBER                 SE Assigned by preference order; All classical conditions satisfied
+    6 S07 Oussama            13.0  SE > IA > CYBER                 SE Assigned by preference order; All classical conditions satisfied
+    7 S05   Karim            12.5  CYBER > SE > IA              CYBER Assigned by preference order; All classical conditions satisfied
+    8 S10   Fares            12.3  CYBER > SE > IA                 SE Assigned by preference order; All classical conditions satisfied
+    9 S08    Nada            12.0  SE > CYBER > IA                 SE Assigned by preference order; All classical conditions satisfied
+   10 S04    Mina            11.2  SE > IA > CYBER       Not assigned                     No accessible specialty with available seats
+\nRemaining seats: {'IA': 0, 'SE': 0, 'CYBER': 1}
+\nResults saved in: /mnt/data/university_orientation_classical/results
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.

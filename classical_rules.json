@@ -1,0 +1,36 @@
+{
+    "seat_quotas": {
+        "IA": 3,
+        "SE": 4,
+        "CYBER": 3
+    },
+    "minimum_annual_average": 10,
+    "minimum_essential_grade": 10,
+    "minimum_interest": 5,
+    "specialties": {
+        "IA": {
+            "essential_subjects": [
+                "algorithms",
+                "mathematics",
+                "probability_statistics"
+            ],
+            "interest_column": "interest_ai"
+        },
+        "SE": {
+            "essential_subjects": [
+                "algorithms",
+                "programming",
+                "software_engineering",
+                "databases"
+            ],
+            "interest_column": "interest_se"
+        },
+        "CYBER": {
+            "essential_subjects": [
+                "networks",
+                "systems_security"
+            ],
+            "interest_column": "interest_cyber"
+        }
+    }
+}
