@@ -1,0 +1,11 @@
+student,average,repeated_years,classical_rank,default_rank,exception_applied,preferences_from_interest,default_allocation
+Meriem,16.8,0.0,1,1,None,IA > SE > CYBER,IA
+Rym,15.2,0.0,2,2,None,IA > SE > CYBER,IA
+Yacine,14.5,1.0,3,3,None,CYBER > SE > IA,CYBER
+Walid,14.0,0.0,4,4,None,IA > CYBER,CYBER
+Sara,13.8,0.0,5,5,None,SE > IA > CYBER,SE
+Karim,12.5,0.0,7,6,None,CYBER > SE > IA,CYBER
+Oussama,13.0,2.0,6,7,Repeated years >= 2: +2 ranking positions,SE > IA > CYBER,SE
+Fares,12.3,1.0,8,8,None,CYBER > SE > IA,CYBER
+Nada,12.0,0.0,9,9,None,SE > CYBER,SE
+Mina,11.2,0.0,10,10,None,SE > IA > CYBER,SE

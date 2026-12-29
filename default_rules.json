@@ -1,0 +1,65 @@
+{
+  "project": "University Orientation - Default Reasoning",
+  "important_note": "The values below are illustrative project assumptions, not claims about official Algerian regulations.",
+  "default_rules": [
+    {
+      "id": "D1",
+      "name": "Average-based provisional ranking",
+      "default": "Normally, eligible students are ranked by annual average, highest first.",
+      "exception": "The repeated-years exception in D2 modifies the student's ranking position."
+    },
+    {
+      "id": "D2",
+      "name": "Repeated-years penalty",
+      "default": "A student keeps their normal average-based ranking priority.",
+      "exception": "If the student has repeated at least two years, move them down two ranking positions.",
+      "condition": "number_of_repeats >= 2",
+      "effect": "ranking_positions_lost = 2"
+    },
+    {
+      "id": "D3",
+      "name": "Fixed seat capacity",
+      "default": "Use the currently announced seat quota for each specialty.",
+      "exception": "If an official updated quota is received, discard the old allocation and recalculate."
+    },
+    {
+      "id": "D4",
+      "name": "Regular admission route",
+      "default": "Assume a candidate follows the regular admission route.",
+      "exception": "If an approved transfer-priority fact is supplied, apply the configured transfer priority procedure.",
+      "implementation_note": "Not automatically activated: the current student dataset does not establish official transfer priority."
+    },
+    {
+      "id": "D5",
+      "name": "Ordinary seat allocation",
+      "default": "Allocate seats in ranking order, trying preferences from highest interest to lowest.",
+      "exception": "If a verified reserved-seat eligibility and an official reservation rule are supplied, recalculate under that rule.",
+      "implementation_note": "No reserved category is assumed unless the dataset and official rule explicitly identify one."
+    },
+    {
+      "id": "D6",
+      "name": "Provisional suitability with incomplete evidence",
+      "default": "If available information supports suitability, keep the recommendation provisional when a required field is UNKNOWN.",
+      "exception": "When the missing required information becomes available and contradicts suitability, withdraw that provisional recommendation.",
+      "implementation_note": "This rule concerns recommendation status, not late grade changes after a real orientation deadline."
+    }
+  ],
+  "seat_quotas": {
+    "IA": 3,
+    "SE": 4,
+    "CYBER": 3
+  },
+  "changed_capacity_scenario": {
+    "description": "Illustrative scenario only: an official update changes the number of seats.",
+    "seat_quotas": {
+      "IA": 2,
+      "SE": 4,
+      "CYBER": 4
+    }
+  },
+  "repeated_years": {
+    "threshold": 2,
+    "ranking_positions_lost": 2,
+    "note": "This is a transparent simulation choice for the course project, not an official Algerian penalty."
+  }
+}
